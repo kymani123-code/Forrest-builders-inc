@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Forrest Builders Inc. - Quality Construction Services" />
+  <title>Forrest Builders Inc.</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: '#1f3d2b',   // dark green
+            earth: '#6b4f3f',    // brown
+            accent: '#f4a261',   // soft orange
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-black">
+
+  <!-- Navbar -->
+  <header class="bg-forest text-white shadow-md">
+    <nav class="max-w-7xl mx-auto px-6 py-6 flex justify-between items-center">
+      <div class="flex items-center">
+        <img src="c:\Users\forre\Downloads\forrestbuilder PDF (1).jpg" alt="Forrest Builders Logo" class = "h-16 w-16 rounded-full border-3 border-white">
+        <h1 class="text-2xl font-bold ml-4">Forrest Builders Inc.</h1>
+      </div>
+      <ul class="flex space-x-6">
+        <li><a href="#home" class="hover:text-accent">Home</a></li>
+        <li><a href="#about" class="hover:text-accent">About</a></li>
+        <li><a href="#services" class="hover:text-accent">Services</a></li>
+        <li><a href="#contact" class="hover:text-accent">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="bg-[url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c')] bg-cover bg-center">
+    <div class="bg-black/60">
+      <div class="max-w-7xl mx-auto px-6 py-32 text-center text-white">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">Building Quality You Can Trust</h2>
+        <p class="text-lg mb-8">Residential & Commercial Construction Done Right</p>
+        <a href="#contact" class="bg-accent text-black px-6 py-3 rounded-lg font-semibold hover:bg-orange-400 transition">Get a Free Estimate</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-gray-50">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold text-forest mb-6">About Us</h2>
+      <p class="text-gray-700 leading-relaxed">
+        Forrest Builders Inc. has proudly served clients for over 20 years, delivering high-quality construction services with craftsmanship, integrity, and attention to detail. Whether residential or commercial, we treat every project like it’s our own.
+      </p>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-20">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center text-forest mb-12">Our Services</h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-2xl shadow-lg p-6 border-t-4 border-accent">
+          <h3 class="text-xl font-semibold mb-3 text-earth">Residential Construction</h3>
+          <p class="text-gray-600">Custom homes built with premium materials and expert craftsmanship.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-lg p-6 border-t-4 border-accent">
+          <h3 class="text-xl font-semibold mb-3 text-earth">Commercial Projects</h3>
+          <p class="text-gray-600">Offices, retail spaces, and commercial builds completed on time and on budget.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-lg p-6 border-t-4 border-accent">
+          <h3 class="text-xl font-semibold mb-3 text-earth">Renovations</h3>
+          <p class="text-gray-600">Modernize and transform your space with our renovation expertise.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-forest text-white">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-8">Contact Us</h2>
+
+      <form
+  action="https://formspree.io/f/mojqkqgy"
+  method="POST"
+  class="bg-white text-black rounded-2xl shadow-lg p-8 space-y-6"
+>
+  <input type="hidden" name="_subject" value="New Inquiry from Forrest Builders Website" />
+
+  <div>
+  <label class="block font-semibold mb-1">Name</label>
+  <input
+    type="text"
+    name="name"
+    required
+    class="w-full border rounded-lg px-4 py-2 focus:ring-2 focus:ring-accent focus:outline-none"
+  />
+</div>
+
+  <div>
+    <label class="block font-semibold mb-1">Email</label>
+    <input
+      type="email"
+      name="email"
+      required
+      class="w-full border rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-accent"
+    />
+  </div>
+
+  <div>
+    <label class="block font-semibold mb-1">Message</label>
+    <textarea
+      name="message"
+      rows="5"
+      required
+      class="w-full border rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-accent"
+    ></textarea>
+  </div>
+
+  <button
+    type="submit"
+    class="w-full bg-accent text-black font-semibold py-3 rounded-lg hover:bg-orange-400 transition"
+  >
+    Send Message
+  </button>
+</form>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black text-white text-center py-6">
+    <div class="flex justify-center space-x-6 mb-4">
+      <a href="#" class="hover:text-accent" target="_blank">Facebook</a>
+      <a href="https://www.instagram.com/forrestbuilders_inc/?hl=en" class="hover:text-accent" target="_blank">Instagram</a>
+      <a href="https://ca.indeed.com/cmp/Forrest-Builders-Inc.-1/salaries/Carpenter/Edmonton-AB" class="hover:text-accent" target="_blank">Indeed</a>
+    </div>
+    <p>&copy; 2025 Forrest Builders Inc. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
